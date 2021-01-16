@@ -2,4 +2,4 @@ Welcome to the api-standards-committee wiki!
 
 Setting up shop here until we find something better...
 
-* [[API implementation guides|API Implementation Guides]]
+* [[API Implementation Guides: a proposal|API Implementation Guides]]
