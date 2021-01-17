@@ -15,6 +15,15 @@ A "Guide" may be comprised of one or more the following components:
 
 ### Custom software implementation guide
 
-Laboratories increasingly have the means and motivation to develop in-house software to meet objectives related to data analysis, lab operations, data storage, quality improvement, etc. This software may be deployed in a context in which is it subject to a regulatory framework such as HIPAA, CAP (eg, bioinformatics software), 21 CFR part 11 (eg, software used in the context of clinical trials). Even in the absence of a clearly-defined regulatory framework, it is useful to be aware of best practices from software engineering.        
+Laboratories increasingly have both the motivation and the means to develop in-house software to meet objectives related to data analysis, lab operations, data storage, quality improvement, etc. This software is likely to be deployed in a context in subject to regulations arising from  HIPAA, CAP checklists (eg, bioinformatics software), 21 CFR part 11 (eg, software used in the context of clinical trials). Even in the absence of a clearly-defined regulatory framework, it is useful to follow best practices from software engineering. Topics spanning the software development lifecycle addressed in this guide might include:  
+
+* Specifications
+* Testing and validation
+* User acceptance
+* Change control (especially including use of version control and collaborative development)
+* Documentation
+* Data security
 
 ### Whole slide imaging implementation guide
+
+(project description?)
