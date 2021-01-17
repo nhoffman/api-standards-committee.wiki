@@ -6,7 +6,7 @@ Under the umbrella of the API Standards Committee, the 2021 - 2023 co-chairs pro
 
 A "Guide" may be comprised of one or more the following components:
 
-* **Templates for policies and procedures** These documents would provide a starting point for creating policies and procedures satisfying operational and compliance-related requirements. The primary value will be to offer a taxonomy of documents and topics that are likely to be required in a given domain.
+* **Templates for policies and procedures** These documents would provide a starting point for creating policies and procedures satisfying operational and compliance-related requirements. The primary value will be to offer a taxonomy of documents and topics that are likely to be required in a given domain, along with some boilerplate language where appropriate.
 * **Implementation checklists** Suggests a prescribed series of components or steps (with or without an implied order) to facilitate or ensure the completeness of an implementation.   
 * **Annotations** Informal treatment of topics addressed in the context of an implementation. May provide comments, suggestions, anecdotes, examples, etc.
 * **Academic publications** Guides that reach a sufficient level of maturity may be appropriate for publication in the academic literature.  
