@@ -1,6 +1,4 @@
-Welcome to the api-standards-committee wiki!
-
-Setting up shop here unless/until we find something better...
+Potential projects for the API standards committee 
 
 * [[API Implementation Guides: a proposal|API Implementation Guides]]
   - Whole Slide Imaging
